@@ -1,28 +1,11 @@
 {
-  "name": "link-renewer",
+  "name": "link-renewer-fixed",
   "author": "tamer",
-  "title": "Link Renewer v2",
-  "description": "Resumes failed downloads by matching filenames and updating the original task's URL.",
-  "version": "2.0.0",
-  "homepage": "",
-  "repository": {
-    "url": ""
-  },
+  "title": "Link Renewer (Fixed)",
+  "description": "Uses task.meta.req.setUrl to properly renew expired links.",
+  "version": "1.0.0",
   "scripts": [
-    {
-      "event": "onError",
-      "match": {
-        "urls": ["*://*/*"]
-      },
-      "entry": "index.js"
-    },
-    {
-      "event": "onResolve",
-      "match": {
-        "urls": ["*://*/*"]
-      },
-      "entry": "index.js"
-    }
+    { "event": "onError", "match": { "urls": ["*://*/*"] }, "entry": "index.js" }
   ],
   "settings": []
 }
