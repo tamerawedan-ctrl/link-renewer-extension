@@ -1,32 +1,28 @@
 {
-    "name": "link-renewer",
-    "author": "tamer",
-    "title": "Link Renewer",
-    "description": "Matches newly imported links with previously failed tasks by filename and automatically resumes their partial downloads.",
-    "version": "1.0.0",
-    "homepage": "",
-    "repository": {
-        "url": ""
+  "name": "link-renewer",
+  "author": "tamer",
+  "title": "Link Renewer v2",
+  "description": "Resumes failed downloads by matching filenames and updating the original task's URL.",
+  "version": "2.0.0",
+  "homepage": "",
+  "repository": {
+    "url": ""
+  },
+  "scripts": [
+    {
+      "event": "onError",
+      "match": {
+        "urls": ["*://*/*"]
+      },
+      "entry": "index.js"
     },
-    "scripts": [
-        {
-            "event": "onError",
-            "match": {
-                "urls": [
-                    "*://*/*"
-                ]
-            },
-            "entry": "index.js"
-        },
-        {
-            "event": "onResolve",
-            "match": {
-                "urls": [
-                    "*://*/*"
-                ]
-            },
-            "entry": "index.js"
-        }
-    ],
-    "settings": []
+    {
+      "event": "onResolve",
+      "match": {
+        "urls": ["*://*/*"]
+      },
+      "entry": "index.js"
+    }
+  ],
+  "settings": []
 }
